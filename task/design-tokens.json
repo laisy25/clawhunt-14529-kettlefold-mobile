@@ -1,0 +1,156 @@
+{
+  "name": "Kettlefold Mobile Tokens",
+  "version": "1.0.0",
+  "description": "Original synthetic design tokens for the Kettlefold mobile UI replication task. All values are authored in this repository.",
+  "color": {
+    "paper": "#F5EEE1",
+    "surface": "#FFFCF5",
+    "ink": "#231A14",
+    "inkMuted": "#6A5A4C",
+    "line": "#E7D9C7",
+    "accent": "#A64B2A",
+    "accentSoft": "#F0D4C4",
+    "green": "#1C4035",
+    "greenDeep": "#14332A",
+    "greenSoft": "#2B5547",
+    "cream": "#F8EDDA",
+    "creamMuted": "#CDBDAA",
+    "gold": "#DDA35B",
+    "goldSoft": "#F0D6A9",
+    "terracotta": "#C66E44",
+    "focusLight": "#1D4ED8",
+    "focusDark": "#F4CC83"
+  },
+  "gradient": {
+    "homeHero": "radial-gradient(125% 130% at 92% -10%, #315F50 0%, #1C4035 48%, #14332A 100%)",
+    "brewScreen": "radial-gradient(120% 76% at 80% -4%, #2D5B4C 0%, rgba(45, 91, 76, 0) 60%), linear-gradient(180deg, #1C4035 0%, #14332A 100%)"
+  },
+  "font": {
+    "display": "Fraunces Variable",
+    "ui": "Inter Variable",
+    "fallbackDisplay": "Georgia, \"Times New Roman\", serif",
+    "fallbackUi": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "displaySource": "@fontsource-variable/fraunces@5.3.2",
+    "uiSource": "@fontsource-variable/inter@5.3.2",
+    "license": "SIL OFL 1.1"
+  },
+  "type": {
+    "homeTitle": {
+      "family": "display",
+      "size": "34px",
+      "lineHeight": "38px",
+      "weight": 600,
+      "letterSpacing": "-0.025em"
+    },
+    "heroName": {
+      "family": "display",
+      "size": "30px",
+      "lineHeight": "32px",
+      "weight": 600,
+      "letterSpacing": "-0.025em"
+    },
+    "sectionTitle": {
+      "family": "display",
+      "size": "20px",
+      "lineHeight": "24px",
+      "weight": 600,
+      "letterSpacing": "-0.015em"
+    },
+    "recipeTitle": {
+      "family": "display",
+      "size": "32px",
+      "lineHeight": "35px",
+      "weight": 600,
+      "letterSpacing": "-0.025em"
+    },
+    "timerTitle": {
+      "family": "display",
+      "size": "34px",
+      "lineHeight": "38px",
+      "weight": 600,
+      "letterSpacing": "-0.025em"
+    },
+    "timerDigits": {
+      "family": "ui",
+      "size": "54px",
+      "lineHeight": "60px",
+      "weight": 600,
+      "letterSpacing": "-0.035em",
+      "fontVariantNumeric": "tabular-nums"
+    },
+    "body": {
+      "family": "ui",
+      "size": "13px",
+      "lineHeight": "18px",
+      "weight": 400
+    },
+    "lede": {
+      "family": "ui",
+      "size": "12.5px",
+      "lineHeight": "18px",
+      "weight": 400
+    },
+    "small": {
+      "family": "ui",
+      "size": "11.5px",
+      "lineHeight": "16px",
+      "weight": 400
+    },
+    "overline": {
+      "family": "ui",
+      "size": "10px",
+      "lineHeight": "12px",
+      "weight": 650,
+      "letterSpacing": "0.16em",
+      "textTransform": "uppercase"
+    },
+    "button": {
+      "family": "ui",
+      "size": "12.5px",
+      "lineHeight": "16px",
+      "weight": 650
+    }
+  },
+  "radius": {
+    "card": "28px",
+    "row": "18px",
+    "tile": "14px",
+    "pill": "999px",
+    "timerPanel": "22px",
+    "timerStep": "14px",
+    "circle": "50%"
+  },
+  "layout": {
+    "referenceViewport": { "width": 390, "height": 844 },
+    "appMaxWidth": 430,
+    "desktopBackdrop": "#111E19",
+    "statusBarHeight": 40,
+    "homeIndicatorHeight": 20,
+    "pagePadding": 20,
+    "narrowPagePadding": 16,
+    "homeHeroHeight": 196,
+    "recipeRowHeight": 58,
+    "recipeRowGap": 8,
+    "chipHeight": 38,
+    "detailHeroHeight": 176,
+    "statTileHeight": 52,
+    "statGap": 8,
+    "startButtonHeight": 52,
+    "timerRingDiameter": 252,
+    "timerRingStroke": 10,
+    "timerControlDiameter": 68,
+    "narrowTimerRingDiameter": 224,
+    "narrowBreakpoint": 360
+  },
+  "motion": {
+    "fast": "160ms",
+    "standard": "250ms",
+    "easing": "ease",
+    "reducedMotion": "0.01ms"
+  },
+  "breakpoints": {
+    "narrow": "<= 360px",
+    "reference": "390 x 844",
+    "desktopShell": "> 430px centred phone shell"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "brand": "Kettlefold",
+  "tagline": "Slow coffee, measured.",
+  "featuredId": "aster-vale",
+  "filters": ["All", "Light", "Medium", "Dark"],
+  "recipes": [
+    {
+      "id": "aster-vale",
+      "name": "Aster Vale",
+      "origin": "Aster Vale, Ethiopia",
+      "originShort": "Ethiopia",
+      "process": "Washed",
+      "roast": "Light",
+      "altitude": "1,950 m",
+      "notes": ["White peach", "Jasmine", "Honey"],
+      "description": "A bright washed highland cup with a tea-like body, soft stone fruit and a clean floral finish.",
+      "doseGrams": 15,
+      "waterGrams": 250,
+      "ratio": "1:16.7",
+      "temperatureC": 93,
+      "grind": "Medium-fine",
+      "totalSeconds": 210,
+      "color": "#E8C18B",
+      "steps": [
+        { "label": "Bloom", "startSeconds": 0, "waterGrams": 40, "note": "Swirl gently" },
+        { "label": "Pour 1", "startSeconds": 45, "waterGrams": 120, "note": "Slow spiral" },
+        { "label": "Pour 2", "startSeconds": 95, "waterGrams": 200, "note": "Centre pour" },
+        { "label": "Finish", "startSeconds": 150, "waterGrams": 250, "note": "Let it draw down" }
+      ]
+    },
+    {
+      "id": "bellwether",
+      "name": "Bellwether",
+      "origin": "Huila, Colombia",
+      "originShort": "Colombia",
+      "process": "Natural",
+      "roast": "Medium",
+      "altitude": "1,700 m",
+      "notes": ["Red apple", "Cocoa", "Orange peel"],
+      "description": "A rounded natural with red-fruit sweetness, cocoa depth and a bright citrus lift.",
+      "doseGrams": 15,
+      "waterGrams": 240,
+      "ratio": "1:16.0",
+      "temperatureC": 92,
+      "grind": "Medium",
+      "totalSeconds": 195,
+      "color": "#D8A06F",
+      "steps": [
+        { "label": "Bloom", "startSeconds": 0, "waterGrams": 45, "note": "Swirl gently" },
+        { "label": "Pour 1", "startSeconds": 40, "waterGrams": 120, "note": "Slow spiral" },
+        { "label": "Pour 2", "startSeconds": 90, "waterGrams": 190, "note": "Centre pour" },
+        { "label": "Finish", "startSeconds": 140, "waterGrams": 240, "note": "Let it draw down" }
+      ]
+    },
+    {
+      "id": "ochre-line",
+      "name": "Ochre Line",
+      "origin": "Cerrado, Brazil",
+      "originShort": "Brazil",
+      "process": "Pulped natural",
+      "roast": "Medium",
+      "altitude": "1,100 m",
+      "notes": ["Hazelnut", "Caramel", "Dried fig"],
+      "description": "A sweet, low-acid cup built for slow mornings: toasted hazelnut, soft caramel and dried fruit.",
+      "doseGrams": 16,
+      "waterGrams": 256,
+      "ratio": "1:16.0",
+      "temperatureC": 92,
+      "grind": "Medium",
+      "totalSeconds": 200,
+      "color": "#D3A46E",
+      "steps": [
+        { "label": "Bloom", "startSeconds": 0, "waterGrams": 48, "note": "Swirl gently" },
+        { "label": "Pour 1", "startSeconds": 40, "waterGrams": 128, "note": "Slow spiral" },
+        { "label": "Pour 2", "startSeconds": 95, "waterGrams": 200, "note": "Centre pour" },
+        { "label": "Finish", "startSeconds": 145, "waterGrams": 256, "note": "Let it draw down" }
+      ]
+    },
+    {
+      "id": "night-orchard",
+      "name": "Night Orchard",
+      "origin": "Lake Toba, Sumatra",
+      "originShort": "Sumatra",
+      "process": "Wet-hulled",
+      "roast": "Dark",
+      "altitude": "1,400 m",
+      "notes": ["Dark cocoa", "Cedar", "Black cherry"],
+      "description": "A deeper roast with velvety cocoa, cedar spice and a long black-cherry finish.",
+      "doseGrams": 16,
+      "waterGrams": 250,
+      "ratio": "1:15.6",
+      "temperatureC": 91,
+      "grind": "Medium-coarse",
+      "totalSeconds": 225,
+      "color": "#B7876B",
+      "steps": [
+        { "label": "Bloom", "startSeconds": 0, "waterGrams": 50, "note": "Swirl gently" },
+        { "label": "Pour 1", "startSeconds": 50, "waterGrams": 130, "note": "Slow spiral" },
+        { "label": "Pour 2", "startSeconds": 110, "waterGrams": 200, "note": "Centre pour" },
+        { "label": "Finish", "startSeconds": 165, "waterGrams": 250, "note": "Let it draw down" }
+      ]
+    }
+  ]
+}

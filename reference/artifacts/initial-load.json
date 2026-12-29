@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-29T11:04:29.048Z",
+  "route": "/",
+  "environment": {
+    "browser": "151.0.7922.34",
+    "platform": "win32 x64",
+    "node": "v24.14.0",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "timezone": "UTC",
+    "reducedMotion": "reduce",
+    "coldContext": true
+  },
+  "navigation": {
+    "transferSize": 947,
+    "encodedBodySize": 647,
+    "decodedBodySize": 647
+  },
+  "resources": [
+    {
+      "name": "assets/index-CWepVwsu.js",
+      "initiatorType": "script",
+      "transferSize": 52912,
+      "encodedBodySize": 52612,
+      "decodedBodySize": 168072
+    },
+    {
+      "name": "assets/index-BSpk_OuW.css",
+      "initiatorType": "link",
+      "transferSize": 4474,
+      "encodedBodySize": 4174,
+      "decodedBodySize": 18812
+    },
+    {
+      "name": "assets/inter-latin-wght-normal-B-_oQOMI.woff2",
+      "initiatorType": "css",
+      "transferSize": 48668,
+      "encodedBodySize": 48368,
+      "decodedBodySize": 48368
+    },
+    {
+      "name": "assets/fraunces-latin-wght-normal-rT_7SC_4.woff2",
+      "initiatorType": "css",
+      "transferSize": 36744,
+      "encodedBodySize": 36444,
+      "decodedBodySize": 36444
+    }
+  ],
+  "requests": [
+    {
+      "path": "",
+      "status": 200,
+      "contentType": "text/html",
+      "encodedBodySize": 647
+    },
+    {
+      "path": "assets\\index-BSpk_OuW.css",
+      "status": 200,
+      "contentType": "text/css",
+      "encodedBodySize": 18812
+    },
+    {
+      "path": "assets\\index-CWepVwsu.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "encodedBodySize": 168072
+    },
+    {
+      "path": "assets\\inter-latin-wght-normal-B-_oQOMI.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "encodedBodySize": 48368
+    },
+    {
+      "path": "assets\\fraunces-latin-wght-normal-rT_7SC_4.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "encodedBodySize": 36444
+    }
+  ],
+  "totals": {
+    "transferSize": 143745,
+    "encodedBodySize": 142245
+  },
+  "categories": {
+    "js": {
+      "count": 1,
+      "transferSize": 52912,
+      "encodedBodySize": 52612
+    },
+    "css": {
+      "count": 1,
+      "transferSize": 4474,
+      "encodedBodySize": 4174
+    },
+    "fonts": {
+      "count": 2,
+      "transferSize": 85412,
+      "encodedBodySize": 84812
+    }
+  },
+  "budgets": {
+    "totalTransferBytes": 307200,
+    "jsGzipBytes": 153600,
+    "cssGzipBytes": 30720,
+    "loadedFontsBytes": 153600
+  },
+  "passed": true
+}

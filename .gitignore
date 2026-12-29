@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+reference/node_modules/
+dist/
+reference/dist/
+
+# Test and report scratch output
+test-results/
+reference/test-results/
+playwright-report/
+reference/playwright-report/
+coverage/
+
+# Local logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,361 @@
+{
+  "generatedAt": "2026-12-29T11:03:54.942Z",
+  "counts": {
+    "images": 5,
+    "icons": 18,
+    "art": 3,
+    "recipes": 4,
+    "filters": 4,
+    "steps": 16,
+    "rubricItems": 36,
+    "rubricGates": 31,
+    "rubricVisual": 9,
+    "rubricFunctional": 10,
+    "rubricQuantitative": 7,
+    "referenceImages": 5,
+    "imageBytes": 486377
+  },
+  "checks": [
+    {
+      "name": "required file: README.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: VERIFICATION.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: PROVENANCE.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: THIRD_PARTY_NOTICES.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: LICENSE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/brief.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/spec.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/design-tokens.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/data/recipes.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/rubric.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/rubric.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/licenses/CC-BY-4.0.txt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/licenses/Inter-OFL-1.1.txt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/licenses/Fraunces-OFL-1.1.txt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: task/licenses/React-MIT.txt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/package.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/package-lock.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/README.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/src/App.tsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/src/styles.css",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "required file: reference/scripts/visual-check.mjs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "five reference images exist",
+      "pass": true,
+      "detail": "found 5"
+    },
+    {
+      "name": "reference image: home-390x844.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference image is 390x844: home-390x844.png",
+      "pass": true,
+      "detail": "390x844"
+    },
+    {
+      "name": "reference image is non-trivial: home-390x844.png",
+      "pass": true,
+      "detail": "102422 B"
+    },
+    {
+      "name": "reference image: recipe-aster-vale-390x844.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference image is 390x844: recipe-aster-vale-390x844.png",
+      "pass": true,
+      "detail": "390x844"
+    },
+    {
+      "name": "reference image is non-trivial: recipe-aster-vale-390x844.png",
+      "pass": true,
+      "detail": "61151 B"
+    },
+    {
+      "name": "reference image: brew-idle-390x844.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference image is 390x844: brew-idle-390x844.png",
+      "pass": true,
+      "detail": "390x844"
+    },
+    {
+      "name": "reference image is non-trivial: brew-idle-390x844.png",
+      "pass": true,
+      "detail": "106111 B"
+    },
+    {
+      "name": "reference image: brew-running-390x844.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference image is 390x844: brew-running-390x844.png",
+      "pass": true,
+      "detail": "390x844"
+    },
+    {
+      "name": "reference image is non-trivial: brew-running-390x844.png",
+      "pass": true,
+      "detail": "106113 B"
+    },
+    {
+      "name": "reference image: brew-complete-390x844.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference image is 390x844: brew-complete-390x844.png",
+      "pass": true,
+      "detail": "390x844"
+    },
+    {
+      "name": "reference image is non-trivial: brew-complete-390x844.png",
+      "pass": true,
+      "detail": "110580 B"
+    },
+    {
+      "name": "eighteen icon assets",
+      "pass": true,
+      "detail": "found 18"
+    },
+    {
+      "name": "three illustration assets",
+      "pass": true,
+      "detail": "found 3"
+    },
+    {
+      "name": "reference copies every icons asset (18)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference icons assets are byte-identical to task",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference copies every art asset (3)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference art assets are byte-identical to task",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "four recipes",
+      "pass": true,
+      "detail": "found 4"
+    },
+    {
+      "name": "reference and task recipes are byte-identical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "four filter choices",
+      "pass": true,
+      "detail": "found 4"
+    },
+    {
+      "name": "filters are All, Light, Medium, Dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "featured recipe exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "recipe ids are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "roasts are from the filter set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "each recipe has three tasting notes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "each recipe has four steps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all recipe steps are well-formed and monotonic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all recipe timers and ratios are internally consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference copies all four recipes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference does not leak another dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "design tokens expose the canonical values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference package is private and ESM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference has build, preview and verify scripts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference pins React 18",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference pins TypeScript and Vite",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference locks dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference excludes node_modules from git",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rubric has C, V, F, Q and E sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rubric has visual, functional and quantitative gates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every rubric item has id, check, method and mustPass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rubric markdown exists and is referenced by README",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all rubrics use binary wording",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": true
+}
