@@ -4,6 +4,9 @@
 
 一道可直接投入训练/评测的 Visual Coding 题目：给定 5 张 390×844 参考图、一套设计令牌、4 个合成配方与 18 个图标 / 3 张插画，用 **React 18 + TypeScript + Vite** 复刻 Kettlefold 的三屏手冲咖啡流程——首页选配方、配方详情、冲煮计时器——并让筛选、收藏、路由、计时状态机、键盘操作与像素基线都可验证。
 
+- 公开仓库：<https://github.com/laisy25/clawhunt-14529-kettlefold-mobile>
+- 在线演示：<https://laisy25.github.io/clawhunt-14529-kettlefold-mobile/>（`#/`、`#/recipe/aster-vale`、`#/brew/aster-vale`）
+
 <p>
   <img src="task/images/home-390x844.png" width="31%" alt="Kettlefold 首页" />
   <img src="task/images/recipe-aster-vale-390x844.png" width="31%" alt="Aster Vale 配方详情" />
